@@ -1,0 +1,22 @@
+# Probabilistic Modeling – Bayesian Networks & Markov Chains
+
+## Overview
+Desarrollo de modelos probabilísticos utilizando redes Bayesianas y cadenas de Markov para estudiar relaciones entre variables, realizar inferencias y analizar sistemas de transición de estados.
+
+## Topics Covered
+- Bayesian Networks: estructura DAG, aprendizaje de parámetros e inferencia probabilística.
+- Comparative Analysis: evaluación de redes construidas con diferentes tamaños de muestra.
+- Markov Chains: matrices de transición, simulación mediante Random Walk y estados estacionarios.
+
+## Technologies
+- Python
+- NumPy
+- Matplotlib
+- bnlearn
+
+## Notebooks
+- `redes Bayesianas y cadenas de Markov.ipynb`
+- `segunda parte de cadenas de Markov.ipynb`
+
+Utilice el dataset: 
+https://www.kaggle.com/datasets/gregorut/videogamesales

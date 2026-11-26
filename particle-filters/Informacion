@@ -1,0 +1,20 @@
+# Particle Filters – State Estimation & Resampling
+
+## Overview
+Estudio e implementación de filtros de partículas para la estimación de estados en sistemas dinámicos, analizando la degeneración de pesos y diferentes estrategias de remuestreo.
+
+## Topics Covered
+- Particle Filter fundamentals.
+- Particle Weight Degeneracy.
+- Systematic Resampling.
+- Weight-Based Resampling.
+- Adaptive Resampling.
+- State Estimation and Comparative Analysis.
+
+## Technologies
+- Python
+- NumPy
+- Scikit-learn
+
+## Notebook
+- `filtros de partículas y técnicas de resampling.ipynb`
